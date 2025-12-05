@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Bibliothèque SAIDI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="brand">Bibliothèque SAIDI</div>
+            <ul>
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">Restons en lien</span>
+                <h1>Une équipe à votre écoute, sur place ou à distance</h1>
+                <p>Réservez un créneau avec un bibliothécaire, organisez une visite de groupe ou posez-nous vos questions. Nous répondons sous 24 h ouvrées.</p>
+               
+            </div>
+            <img src="contact.jpg" alt="Contact de la bibliothèque">
+        </section>
+    </main>
+
+    <section class="shelf">
+        <h2>Coordonnées</h2>
+        <div class="shelf-grid">
+            <article class="shelf-card">
+                <h3>Adresse</h3>
+                <p>18, rue des Reliures<br>75003 Paris<br>Ouvert du mardi au dimanche.</p>
+            </article>
+            <article class="shelf-card">
+                <h3>Contact</h3>
+                <p>Tél. : +33 (0)1 58 90 23 45<br>Email : contact@bibliotheque-aurora.fr<br>Visio sur rendez-vous.</p>
+            </article>
+            <article class="shelf-card">
+                <h3>Horaires</h3>
+                <p>Mardi - Vendredi : 9h30 → 20h00<br>Samedi : 10h00 → 22h00<br>Dimanche : 10h00 → 18h00</p>
+            </article>
+            <article class="shelf-card">
+                <h3>Accès</h3>
+                <p>Métro : Temple (L.3) / Arts et Métiers (L.3 &amp; 11)<br>Vélos : Station #1107 Barres / Saintonge.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="contact-grid">
+        <div class="form-card">
+            <h2>Écrire un message</h2>
+            <p class="form-help">Laissez-nous quelques informations et nous vous répondons dans la journée (ouvrée).</p>
+            <form id="formulaire-contact" action="#" method="post">
+                <div>
+                    <label for="fullname">Nom complet</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Ex. Camille Durand" required>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="vous@example.com" required>
+                </div>
+                <div>
+                    <label for="subject">Sujet</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">Sélectionner une option</option>
+                        <option value="visite">Organiser une visite</option>
+                        <option value="adhesion">Adhésion / carte membre</option>
+                        <option value="recherche">Aide à la recherche</option>
+                        <option value="autre">Autre demande</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Expliquez votre besoin..." required></textarea>
+                </div>
+                <button class="btn" type="submit">Envoyer la demande</button>
+            </form>
+        </div>
+
+        <div class="form-card">
+            <h2>Préparer votre venue</h2>
+            <p>Consultez notre calendrier d’événements, réservez un salon de recherche ou communiquez vos besoins spécifiques en accessibilité. Notre équipe adapte les espaces pour garantir un confort optimal.</p>
+            <ul>
+                <li>Réservation de salle privée (2h offertes / semaine)</li>
+                <li>Accompagnement aux archives et numérisation sur place</li>
+                <li>Visites guidées pour groupes scolaires ou entreprises</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer>
+           © <%= new Date().getFullYear() %> Bibliothèque SAIDI — SAIDI MOHAMED.
+    </footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Accueil — Bibliothèque SAIDI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="brand">Bibliothèque SAIDI</div>
+            <ul>
+                <li><a href="/">Accueil</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge">Depuis 2025</span>
+                <h1>Un refuge pour les amoureux des livres</h1>
+                <p>Découvrez plus de 40 000 ouvrages rares, une salle de lecture baignée de lumière et une équipe passionnée prête à vous guider dans chaque exploration littéraire.</p>
+                <div class="actions">
+                    <a class="btn" href="/services">Explorer les collections</a>
+                    <a class="btn" href="/contact" style="background: var(--teal); color: #fff;">Devenir membre</a>
+                </div>
+            </div>
+            <img src="home.avif" alt="Salle de lecture chaleureuse">
+        </section>
+    </main>
+
+    <section class="shelf">
+        <h2>Collections phares</h2>
+        <div class="shelf-grid">
+            <article class="shelf-card">
+                <h3>Romans &amp; essais</h3>
+                <p>Des classiques incontournables aux voix contemporaines qui redéfinissent la littérature francophone et internationale.</p>
+            </article>
+            <article class="shelf-card">
+                <h3>Sciences &amp; découvertes</h3>
+                <p>Revues spécialisées, ouvrages universitaires et ressources numériques pour nourrir la curiosité des esprits scientifiques.</p>
+            </article>
+            <article class="shelf-card">
+                <h3>Espace jeunesse</h3>
+                <p>Albums illustrés, contes et ateliers ludiques pour initier les plus jeunes au plaisir de la lecture.</p>
+            </article>
+            <article class="shelf-card">
+                <h3>Archives locales</h3>
+                <p>Cartes, manuscrits et photographies retraçant l’histoire de la région, disponibles sur demande.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+           © <%= new Date().getFullYear() %> Bibliothèque SAIDI — SAIDI MOHAMED.
+    </footer>
+</body>
+</html>
